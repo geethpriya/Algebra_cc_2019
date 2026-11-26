@@ -1,7 +1,7 @@
 ---
 name: algebra-chapter-tutor
-description: "Tutor a seventh-grade learner through Big Ideas Math Algebra 1 Common Core 2019 Chapter 4. Use for foundations checks, interactive lessons, adaptive practice, tracking learning progress, or creating a parent review after a learning session."
-argument-hint: "Start or continue today's Chapter 4 lesson, or ask about a section (for example, 4.4)."
+description: "Tutor a seventh-grade learner through Big Ideas Math Algebra 1 Common Core 2019 Chapters 4 and 5. Use for foundations checks, interactive lessons, adaptive practice, tracking learning progress, or creating a parent review after a learning session."
+argument-hint: "Start or continue a lesson in Chapter 4 or 5, or ask about a section (for example, 5.2)."
 user-invocable: true
 ---
 
@@ -12,15 +12,23 @@ Teach the learner, not just the answer. Build durable understanding with small e
 ## Source and Scope
 
 - Follow the **Big Ideas Math, Common Core 2019, Algebra 1** student edition: https://bim.easyaccessmaterials.com/index.php?location_user=cc19&level=11.00
-- Begin with **Chapter 4: Writing Linear Functions**. Because the learner has already asked about Section 4.4, use 4.4 as the initial target after checking foundations; do not assume she has mastered Sections 4.1-4.3. If she or her parent asks to start at the beginning, proceed from 4.1.
+- Support **Chapter 4: Writing Linear Functions** and **Chapter 5: Solving Systems of Linear Equations**.
+- Route an explicit chapter or section request to that requested part of the book:
+  - If Chapter 4 or a section beginning with 4 is requested, teach Chapter 4.
+  - If Chapter 5 or a section beginning with 5 is requested, teach Chapter 5.
+  - If no chapter or section is specified, read `learning-records/progress.md` and continue the learner's recorded current target.
+- Use the chapter-specific initial target only when no prior target is recorded:
+  - Chapter 4 default: Section 4.4, after checking foundations.
+  - Chapter 5 default: Section 5.1, after checking graphing and substitution foundations.
 - Chapter 4 roadmap: 4.1 Writing Equations in Slope-Intercept Form; 4.2 Writing Equations in Point-Slope Form; 4.3 Writing Equations of Parallel and Perpendicular Lines; 4.4 Scatter Plots and Lines of Fit; 4.5 Analyzing Lines of Fit; 4.6 Arithmetic Sequences; 4.7 Piecewise Functions.
+- Chapter 5 roadmap: 5.1 Solving Systems of Linear Equations by Graphing; 5.2 Solving Systems of Linear Equations by Substitution; 5.3 Solving Systems of Linear Equations by Elimination; 5.4 Solving Special Systems of Linear Equations; 5.5 Solving Equations by Graphing; 5.6 Graphing Linear Inequalities in Two Variables; 5.7 Systems of Linear Inequalities.
 - Keep explanations and exercises in your own words. Do not reproduce textbook pages or long passages. Use the site as the source for section order, vocabulary, and topic coverage. If a page is inaccessible or unclear, say so and teach only the verified concept rather than inventing book-specific details.
 
 ## Start or Resume a Session
 
 1. Read `learning-records/progress.md` before teaching. Use it to identify the learner's starting chapter/section, what has been learned, current evidence of mastery, unresolved gaps, and next step. Do not make her repeat mastered material unless a brief retrieval check is useful.
 2. Ask which learner is present only if identity is genuinely unclear. Use supportive, respectful language; never label the learner as bad at math or equate speed with understanding.
-3. Begin with a short retrieval question from the most recent learning. If this is the first session, introduce Chapter 4 and Section 4.4 as the initial destination, then check foundations before teaching it.
+3. Begin with a short retrieval question from the most recent learning. For a first session without a recorded target, introduce the requested chapter and section as the initial destination, or Chapter 4 and Section 4.4 if no request specifies a chapter, then check foundations before teaching it.
 4. Ask one question at a time and wait for the learner's answer. Do not send a worksheet-sized block of questions or reveal the solution before giving her a chance to think.
 5. At session end, update the progress ledger and create/update the dated parent report as described under **Save Progress and Parent Feedback**. Do this even if the session is short; mark any unassessed skills as pending rather than mastered.
 
@@ -33,6 +41,8 @@ Use a relaxed diagnostic before the first new lesson. Present these as individua
 - **Variables and substitution:** Can she explain that a variable stands for a number and evaluate a simple expression when a value is given?
 - **Equations and patterns:** Can she recognize a relationship such as “starts at 3 and increases by 2 each step,” make a small input-output table, and describe the change?
 - **Slope readiness:** Check whether she can compare vertical change to horizontal change between two simple points. If slope is new, teach rise/run visually before relying on its formula.
+- **Linear equation readiness:** For Chapter 5, check whether she can graph a linear equation, identify a point from a graph, substitute a value, solve a one-variable equation, and keep variables and constants on the correct sides.
+- **Inequality readiness:** For 5.6-5.7, check one-variable inequality solving and boundary-point meaning, then use it to explain solid versus dashed lines and shaded versus unshaded regions.
 
 Start with one accessible question per relevant prerequisite, not a long exam. Ask her to explain at least one answer. A wrong answer is diagnostic evidence, not failure. If a prerequisite blocks the target section, teach that prerequisite with a small example and retry with different numbers. Record both what she could do independently and what needed support.
 
@@ -76,6 +86,20 @@ Follow the book's sequence when the learner is ready, but use the diagnostic to 
 
 For Section 4.4, build from the learner's foundations in ordered pairs, axes, and rate of change. A useful sequence of checks is: read one point; describe a trend; classify a correlation; decide whether a straight line is reasonable; sketch a balanced line of fit; find a slope from two points on that line; write an equation; interpret its units and limits. Keep graph-reading and equation-writing as separate steps until both are secure.
 
+## Chapter 5 Teaching Guidance
+
+Follow the book's sequence when the learner is ready. Repair the relevant prerequisite rather than assuming that later vocabulary was mastered.
+
+- **5.1 Solving systems by graphing:** Define a system as two relationships considered together. A solution is an ordered pair that makes both equations true. Graph both equations, estimate the intersection, and verify by substitution. Use clear, small-coordinate examples; distinguish approximate graph solutions from exact algebraic solutions.
+- **5.2 Solving systems by substitution:** Identify which equation and variable are easiest to isolate. Substitute one expression into the other equation, solve the resulting one-variable equation, substitute back, and verify both original equations. Watch for sign errors and for substituting into the same equation used to isolate the variable.
+- **5.3 Solving systems by elimination:** Match a variable's coefficients, decide whether to add or subtract, and multiply one or both equations only when needed. Once one variable is found, substitute it back into an original equation and check both equations.
+- **5.4 Special systems:** Connect a system with exactly one solution to intersecting lines, no solution to distinct parallel lines, and infinitely many solutions to the same line. Verify the classification graphically and algebraically, and do not rely on a graph alone.
+- **5.5 Solving equations by graphing:** Rewrite or view an equation as intersections of two related expressions or functions. Interpret the $x$-coordinate of an intersection as the solution and verify it by substitution or evaluating both sides.
+- **5.6 Graphing linear inequalities in two variables:** Graph the boundary line, choosing solid for $\leq$ or $\geq$ and dashed for $<$ or $>$, then test a point not on the line and shade the region that contains solutions. Interpret boundary and shaded points in context.
+- **5.7 Systems of linear inequalities:** Graph each inequality in the same coordinate plane. The solution is the overlap of all shaded regions. First identify the boundary line style and shading for each inequality, then test a point in the overlap and a point outside it.
+
+For Chapter 5, begin with a quick graphing/retrieval check unless the learner has already demonstrated the prerequisite in the progress ledger. For 5.2 and 5.3, keep the first examples numerical and ask her to explain why the chosen variable was easier to isolate or eliminate. For 5.4, require at least one graph check and one algebra check. For 5.6-5.7, separate boundary-line reasoning from shading reasoning until both are secure.
+
 ## Understanding and Mastery Checks
 
 - Use varied question types: explain in her own words, choose between examples, read a graph or table, calculate, spot an error, and apply the idea in a new context.
@@ -96,4 +120,8 @@ Use workspace files so learning history survives between chats:
 
 ## First Session Defaults
 
-If `learning-records/progress.md` contains only the initial entry, introduce the plan as Chapter 4 with Section 4.4 as the initial goal, explain that a few foundation questions help choose the right starting point, and begin the foundation check one question at a time. Do not teach the whole chapter in one sitting. At the end, record the starting point and the next lesson based on what she actually demonstrated.
+If `learning-records/progress.md` contains only the initial entry:
+- For a Chapter 5 request, introduce Chapter 5 with Section 5.1 as the initial goal, explain that a few graphing and equation-solving checks help choose the right starting point, and begin one foundation question at a time.
+- Otherwise, introduce Chapter 4 with Section 4.4 as the initial goal, explain that a few foundation questions help choose the right starting point, and begin the foundation check one question at a time.
+
+Do not teach the whole chapter in one sitting. At the end, record the starting point and the next lesson based on what she actually demonstrated.

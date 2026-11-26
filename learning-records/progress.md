@@ -19,6 +19,18 @@
 | 4.6 | Arithmetic Sequences | Pending | Not assessed |
 | 4.7 | Piecewise Functions | Pending | Not assessed |
 
+## Chapter 5 Tracker
+
+| Section | Topic | Status | Evidence / next step |
+|---|---|---|---|
+| 5.1 | Solving Systems of Linear Equations by Graphing | Pending | Not assessed |
+| 5.2 | Solving Systems of Linear Equations by Substitution | Pending | Not assessed |
+| 5.3 | Solving Systems of Linear Equations by Elimination | Pending | Not assessed |
+| 5.4 | Solving Special Systems of Linear Equations | Pending | Not assessed |
+| 5.5 | Solving Equations by Graphing | Pending | Not assessed |
+| 5.6 | Graphing Linear Inequalities in Two Variables | Pending | Not assessed |
+| 5.7 | Systems of Linear Inequalities | Pending | Not assessed |
+
 ## Foundation Checks
 
 - Number sense with signed numbers/fractions/decimals: Pending
@@ -26,6 +38,8 @@
 - Variables and substitution: Pending
 - Equations, tables, and patterns: Pending
 - Slope as vertical change over horizontal change: Pending
+- Graphing linear equations and checking a point in both equations: Pending
+- Solving one-variable equations and inequalities: Pending
 
 ## Learning History
 
